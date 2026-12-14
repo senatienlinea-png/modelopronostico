@@ -1,6 +1,6 @@
-# Informe diario · El Niño Perú · 2026-12-12
+# Informe diario · El Niño Perú · 2026-12-13
 
-Dato hasta: 2026-12-11. Estado oficial vigente: editar en docs/index.html tras cada comunicado ENFEN.
+Dato hasta: 2026-12-12. Estado oficial vigente: editar en docs/index.html tras cada comunicado ENFEN.
 
 ## Fuentes
 - NOAA CPC (Niño semanal): ok semana 02DEC2026: Niño 1+2 +6.4 °C, Niño 3.4 +3.5 °C
@@ -12,12 +12,12 @@ Dato hasta: 2026-12-11. Estado oficial vigente: editar en docs/index.html tras c
 - Índice observado automático en espera: falta línea base histórica o acumular 7 días de reportes COEN.
 
 ## Zonas de mayor riesgo hoy (índice 0-100)
-- Lluvias, inundaciones y huaicos: Costa norte 61; Costa centro 38; Sierra norte 35
+- Lluvias, inundaciones y huaicos: Costa norte 61; Costa centro 39; Sierra norte 35
 - Déficit hídrico y sequía: Sierra sur 53; Selva sur 27; Selva norte 27
 - Calor extremo: Costa norte 86; Costa centro 72; Costa sur 54
 - Pesca y ecosistema marino: Costa norte 100; Costa centro 90; Costa sur 50
 - Salud: Costa norte 73; Costa centro 55; Costa sur 32
-- Agricultura: Sierra sur 42; Costa norte 42; Costa centro 27
+- Agricultura: Sierra sur 43; Costa norte 43; Costa centro 27
 - Infraestructura vial: Costa norte 55; Costa centro 35; Sierra norte 32
 
 Prototipo de apoyo; no reemplaza los comunicados de ENFEN, SENAMHI e INDECI.
