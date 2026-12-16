@@ -4,7 +4,7 @@ Dato hasta: 2026-12-14. Estado oficial vigente: editar en docs/index.html tras c
 
 ## Fuentes
 - NOAA CPC (Niño semanal): ok semana 09DEC2026: Niño 1+2 +6.4 °C, Niño 3.4 +3.6 °C
-- INDECI COEN (emergencias): ok 19 leídos, 1186 acumulados desde 2026-10-01
+- INDECI COEN (emergencias): error HTTPSConnectionPool(host='portal.indeci.gob.pe', port=443): Max retries exceeded with url: /emergencias/ (Caused by Conn
 - INDECI histórico (línea base): pendiente configura historico en config/fuentes.json
 - SENAMHI / ANA: pendiente sin descarga automática verificada; usa data/manual_observaciones.csv
 
