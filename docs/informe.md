@@ -1,6 +1,6 @@
-# Informe diario · El Niño Perú · 2026-12-26
+# Informe diario · El Niño Perú · 2026-12-27
 
-Dato hasta: 2026-12-25. Estado oficial vigente: editar en docs/index.html tras cada comunicado ENFEN.
+Dato hasta: 2026-12-26. Estado oficial vigente: editar en docs/index.html tras cada comunicado ENFEN.
 
 ## Fuentes
 - NOAA CPC (Niño semanal): ok semana 16DEC2026: Niño 1+2 +6.0 °C, Niño 3.4 +3.6 °C
